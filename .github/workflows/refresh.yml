@@ -1,0 +1,32 @@
+# Redraws the README pictures once a day with fresh GitHub numbers.
+name: Refresh numbers
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 07:00 in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-numbers
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild the pictures
+        run: python3 tools/batcave.py --refresh
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Save them if anything changed
+        run: |
+          git add assets/cave tools/src/data.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile numbers"
+          git push
