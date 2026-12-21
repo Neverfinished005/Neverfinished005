@@ -1,48 +1,35 @@
-<div align="center">
+<img src="./assets/cave/hero.svg" alt="Pixel art of a caped figure in front of glowing monitors inside a cave" width="100%" align="top">
 
-<img src="./assets/g-banner-v6.svg" alt="Rudi" width="100%">
+## About Me
 
-<br>
+<img src="./assets/cave/about.svg" alt="Rudra Vable, Aspiring Software Developer in Vadodara, Gujarat, India. Building ML models, databases and apps. Learning machine learning, DSA, SQL and mobile apps. Open to SDE and ML / AI roles." width="100%" align="top">
 
-<sub><sup>cover art &mdash; Kentaro Miura, <i>Berserk</i></sup></sub><br>
-<sub><code>i spawn at night &middot; code &middot; explore &middot; watch stars &middot; admire nature</code></sub>
-
-</div>
-
-<img src="./assets/g-about.svg" alt="The Dossier" width="100%">
-
-```yaml
-codename:    Neverfinished005
-real_name:   Rudra Vable
-domain:      Vadodara, Gujarat, India
-class:       Aspiring Software Developer
-spells:      Python / Machine Learning / SQL / DSA / Mobile Apps
-active_hours: after dark
-status:      open to SDE and ML / AI roles
-```
-
-I'm building a solid foundation in **Python, machine learning, SQL, data structures and algorithms, and mobile apps**. Most of what I know comes from academic and personal projects: ML models, databases and apps. I like practical things that work, and I'm always learning the next one.
-
-<img src="./assets/g-arsenal.svg" alt="The Arsenal" width="100%">
+## Connect With Me
 
 <p align="center">
-<img src="https://img.shields.io/badge/Python-0b0b0d?style=for-the-badge&logo=python&logoColor=e9e3d1&labelColor=0b0b0d" alt="Python"> <img src="https://img.shields.io/badge/Java-0b0b0d?style=for-the-badge&logo=openjdk&logoColor=e9e3d1&labelColor=0b0b0d" alt="Java"> <img src="https://img.shields.io/badge/C++-0b0b0d?style=for-the-badge&logo=cplusplus&logoColor=e9e3d1&labelColor=0b0b0d" alt="C++"> <img src="https://img.shields.io/badge/JavaScript-0b0b0d?style=for-the-badge&logo=javascript&logoColor=e9e3d1&labelColor=0b0b0d" alt="JavaScript"> <img src="https://img.shields.io/badge/TypeScript-0b0b0d?style=for-the-badge&logo=typescript&logoColor=e9e3d1&labelColor=0b0b0d" alt="TypeScript"> <img src="https://img.shields.io/badge/HTML5-0b0b0d?style=for-the-badge&logo=html5&logoColor=e9e3d1&labelColor=0b0b0d" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-0b0b0d?style=for-the-badge&logo=css3&logoColor=e9e3d1&labelColor=0b0b0d" alt="CSS3"> <img src="https://img.shields.io/badge/React-0b0b0d?style=for-the-badge&logo=react&logoColor=e9e3d1&labelColor=0b0b0d" alt="React"> <img src="https://img.shields.io/badge/Flutter-0b0b0d?style=for-the-badge&logo=flutter&logoColor=e9e3d1&labelColor=0b0b0d" alt="Flutter"> <img src="https://img.shields.io/badge/PostgreSQL-0b0b0d?style=for-the-badge&logo=postgresql&logoColor=e9e3d1&labelColor=0b0b0d" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Git-0b0b0d?style=for-the-badge&logo=git&logoColor=e9e3d1&labelColor=0b0b0d" alt="Git"> <img src="https://img.shields.io/badge/Vercel-0b0b0d?style=for-the-badge&logo=vercel&logoColor=e9e3d1&labelColor=0b0b0d" alt="Vercel">
+<a href="https://github.com/Neverfinished005"><img src="./assets/cave/c-github.svg" alt="GitHub" height="30"></a>
+<a href="https://neverfinished005.github.io/repoverse/"><img src="./assets/cave/c-repoverse.svg" alt="Repoverse live site" height="30"></a>
 </p>
 
-<img src="./assets/g-relics.svg" alt="Relics" width="100%">
+## Tech Stack
 
-<table align="center">
-  <tr>
-    <td align="center" width="33%"><a href="https://github.com/Neverfinished005/AGENTOS-"><b>AGENTOS</b></a><br><sub>Runtime safety guard for LangChain and Python agents</sub></td>
-    <td align="center" width="33%"><a href="https://github.com/Neverfinished005/ORBITGAURD"><b>ORBITGAURD</b></a><br><sub>3D space situational awareness for collision avoidance</sub></td>
-    <td align="center" width="33%"><a href="https://github.com/Neverfinished005/demandanalyzer"><b>demandanalyzer</b></a><br><sub>ML forecasting of seasonal sales and demand</sub></td>
-  </tr>
-</table>
+<img src="./assets/cave/stack.svg" alt="Python, Java, C++, JavaScript, TypeScript, React, Flutter, HTML5, CSS3, PostgreSQL, Git, Vercel" width="100%" align="top">
 
-<img src="./assets/g-vitals.svg" alt="Vital Signs" width="100%">
+<p align="center">
+<img src="./assets/cave/t-ml.svg" alt="Machine Learning" height="30">
+<img src="./assets/cave/t-sql.svg" alt="SQL" height="30">
+<img src="./assets/cave/t-dsa.svg" alt="DSA" height="30">
+<img src="./assets/cave/t-mobile.svg" alt="Mobile Apps" height="30">
+</p>
 
-<img src="./assets/g-stats.svg" alt="GitHub stats" width="100%">
+## Projects
 
-<img src="./assets/g-activity.svg" alt="Graveyard Shift" width="100%">
+<p align="center">
+<a href="https://github.com/Neverfinished005/AGENTOS-"><img src="./assets/cave/p-agentos.svg" alt="AGENTOS: runtime safety guard for LangChain and Python agents" width="50%" align="top"></a><a href="https://github.com/Neverfinished005/ORBITGAURD"><img src="./assets/cave/p-orbitgaurd.svg" alt="ORBITGAURD: 3D space situational awareness for collision avoidance" width="50%" align="top"></a><br>
+<a href="https://github.com/Neverfinished005/demandanalyzer"><img src="./assets/cave/p-demandanalyzer.svg" alt="demandanalyzer: ML forecasting of seasonal sales and demand" width="50%" align="top"></a><a href="https://github.com/Neverfinished005/repoverse"><img src="./assets/cave/p-repoverse.svg" alt="repoverse: Bat-Signal map of 1,450+ useful open-source repos" width="50%" align="top"></a><br>
+<a href="https://github.com/Neverfinished005/virtual-office"><img src="./assets/cave/p-virtual-office.svg" alt="virtual-office: pixel-art office for teams" width="50%" align="top"></a><a href="https://github.com/Neverfinished005/CommerceGuard"><img src="./assets/cave/p-commerceguard.svg" alt="CommerceGuard: payment reconciliation and delivery analytics" width="50%" align="top"></a>
+</p>
 
-<img src="./assets/g-footer.svg" alt="stay nocturnal" width="100%">
+## GitHub Analytics
+
+<img src="./assets/cave/analytics.svg" alt="GitHub analytics: contributions, languages, commits by hour and totals" width="100%" align="top">
